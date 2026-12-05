@@ -16,14 +16,14 @@
 
 ---
 
-### 🌐 Live Environments & Portals
+### Live Environments & Portals
 - **Production Web Application**: [https://credora-fintech.web.app](https://credora-fintech.web.app/)
 - **Interactive Documentation**: [https://team-antimatr.github.io/Credora](https://team-antimatr.github.io/Credora)
 - **API Documentation**: Available locally at `/api/v1/docs` (Swagger UI) and `/api/v1/redoc` (ReDoc)
 
 ---
 
-## 📌 1. Overview & Vision
+## 1. Overview & Vision
 
 **Credora** is an open-source, enterprise-grade credit underwriting and automated loan pre-screening platform. Built specifically to tackle credit assessment for retail and home loan applicants across urban, semi-urban, and rural demographics, Credora bridges automated machine learning scoring with mandatory human-in-the-loop regulatory verification.
 
@@ -35,20 +35,20 @@
 
 ---
 
-## 🚀 2. Key Features
+## 2. Key Features
 
-### 👤 Applicant Experience
+### Applicant Experience
 - **Interactive Eligibility & Self-Service**: Direct loan product selection (Home Loan, Personal Loan, Auto Loan, SME Credit) with instant parameter calculators.
 - **Smart Loan Application Flow**: Multi-step form capturing demographics, financial parameters, property types, and underwriting attributes with real-time validation.
 - **Immutable Application Preview**: Comprehensive, uneditable pre-submission summary displaying verified KYC status, applicant demographics, and underwriting parameters.
 - **Consolidated Dashboard**: Single-pane application status tracker (`Pending Review`, `Pre-Approved`, `On Hold (Docs Pending)`, `Approved`, `Denied`).
 
-### 🛡️ Officer & Admin Operations Desk
+### Officer & Admin Operations Desk
 - **Consolidated 4-Tab Operations Command Center**:
   - **Pending Applications**: Unprocessed applications with real-time model predictions and color-coded risk indicators:
-    - 🟢 **Pre-Approved**: Low credit risk, compliant DTI.
-    - 🟡 **On Hold**: Borderline metrics or pending KYC document verification.
-    - 🔴 **Denied**: High credit risk, severe default probability.
+    - **Pre-Approved (Green)**: Low credit risk, compliant DTI.
+    - **On Hold (Yellow)**: Borderline metrics or pending KYC document verification.
+    - **Denied (Red)**: High credit risk, severe default probability.
   - **Approved Applications**: Final human-verified loans ready for disbursement.
   - **Total Users Activity**: Cross-role activity ledger tracking applicants, verification histories, and decision velocity.
   - **Model Statistics & Telemetry**: Live production model metrics including Accuracy, ROC-AUC, Precision, Recall, confusion matrices, and underwriting driver weights.
@@ -56,7 +56,7 @@
 
 ---
 
-## 🏗️ 3. System Architecture & Workflow
+## 3. System Architecture & Workflow
 
 ```mermaid
 flowchart TD
@@ -86,7 +86,7 @@ flowchart TD
 
 ---
 
-## 💻 4. Technology Stack
+## 4. Technology Stack
 
 | Layer | Component | Description & Role |
 | :--- | :--- | :--- |
@@ -100,7 +100,7 @@ flowchart TD
 
 ---
 
-## 📂 5. Repository Structure
+## 5. Repository Structure
 
 ```
 Credora/
@@ -165,7 +165,7 @@ Credora/
 
 ---
 
-## ⚡ 6. Quick Start & Local Setup
+## 6. Quick Start & Local Setup
 
 ### Prerequisites
 - **Python**: `3.11+`
@@ -228,7 +228,7 @@ Open `http://localhost:5000/frontend/index.html` (or `http://localhost:5000/` if
 
 ---
 
-## 📊 7. Machine Learning Baseline (ML-01 Performance)
+## 7. Machine Learning Baseline (ML-01 Performance)
 
 The baseline model utilizes an **L2-regularized Logistic Regression classifier** with median/mode imputation and standard feature scaling trained on $N = 1,000$ verified banking records (80/20 stratified split).
 
@@ -248,7 +248,7 @@ The baseline model utilizes an **L2-regularized Logistic Regression classifier**
 
 ---
 
-## 🔒 8. Security & Access Control
+## 8. Security & Access Control
 
 - **Role-Based Guards**: Protected pages (`admin.html`) require verified officer roles and redirect unauthorized visitors to the standardized `403 Restricted Access` view.
 - **Route Normalization**: Intelligent path-aware session persistence ensures post-login redirects land directly on destination dashboards without broken pathing or 404s.
@@ -256,7 +256,7 @@ The baseline model utilizes an **L2-regularized Logistic Regression classifier**
 
 ---
 
-## 👥 9. Contributing & License
+## 9. Contributing & License
 
 Contributions, feedback, and issue submissions are welcomed! Please follow these steps:
 1. Fork the Project.
@@ -270,5 +270,5 @@ Distributed under the **MIT License**. See `LICENSE` for more details.
 ---
 
 <p align="center">
-  Developed with ❤️ by <strong>Team Antimatr</strong> • Credora Open Source FinTech Initiative
+  Developed by <strong>Team Antimatr</strong> • Credora Open Source FinTech Initiative
 </p>
