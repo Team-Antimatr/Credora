@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Credora — Staff & Officer Verification Portal</title>
+  <meta name="description" content="Staff and Credit Officer sign-in gateway for the Credora Underwriting & Administration Portal.">
+  <meta name="keywords" content="Credora Admin Login, Credit Officer Portal, Loan Underwriting Staff Authentication">
   <script>
     (function() {
       var role = localStorage.getItem('credora_user_role');
@@ -30,9 +32,14 @@
     <a href="../../index.html" class="flex items-center gap-2 text-[#0F172A]">
       <span class="font-bold text-xl tracking-tight">Credora</span>
     </a>
-    <a href="../app/login.html" class="text-xs font-medium text-[#64748B] hover:text-[#0F172A] transition-colors">
-      Switch to Customer Portal →
-    </a>
+    <div class="flex items-center gap-5">
+      <a href="../../index.html" class="text-xs font-medium text-[#64748B] hover:text-[#0F172A] transition-colors">
+        ← Back to Home
+      </a>
+      <a href="../app/login.html" class="text-xs font-medium text-[#64748B] hover:text-[#0F172A] transition-colors">
+        Switch to Customer Portal →
+      </a>
+    </div>
   </header>
 
   <!-- Login Main -->
